@@ -1,4 +1,13 @@
 {
-  "scanned_files": 5,
-  "groups": []
+  "scanned_files": 41,
+  "groups": [
+    {
+      "size_bytes": 41,
+      "saved_if_dedup_bytes": 41,
+      "files": [
+        "./.git/refs/heads/main",
+        "./.git/refs/remotes/origin/main"
+      ]
+    }
+  ]
 }
